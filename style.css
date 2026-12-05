@@ -701,4 +701,13 @@ footer{
     opacity: 1 !important;
     transform: none !important;
   }
+   @media (max-width: 768px){
+    body{ overflow-x: hidden;}
+    .main, .hero, .content, section{
+      display: block !important;
+      height: auto !important;
+      min-height: auto !important;
+      position: relatve !important;
+    }
+  }
 }
